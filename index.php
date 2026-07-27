@@ -37,9 +37,7 @@
 </head>
 <body>
 
-<div class="container">
-
-    <h1>LEON</h1>
+<div class="container">TEST 1</h1>
 
     <p>This PHP application is deployed automatically using Jenkins.</p>
 
